@@ -41,4 +41,16 @@ delay, owner-only policy changes visible before they take effect.
 
 - It will not hold funds beyond the escrow rail above; it is a checkpoint, not a vault.
 - It will not claim an audit that did not happen.
-- It will not promise a token, a sale, a reward, or a payout beyond the live pool.
+- It will not promise a sale, a reward, or a payout beyond the live pool.
+
+## Official token — anti-clone
+
+The only official LIMENIA token is **$LIMENIA** on Robinhood Chain (chain 4663):
+
+`0x0e827a780ccbd618e220b2b0b4471cbc99c93649`
+
+- Website: https://limenia.xyz
+- X: https://x.com/limeniahq
+- GitHub: https://github.com/limenialabs
+
+Any other contract address using the LIMENIA name or ticker is not the official token. Always verify the address above character by character before buying or signing. This address is also published on the official website config at https://limenia.xyz/api/config.
