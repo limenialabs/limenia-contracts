@@ -45,12 +45,10 @@ delay, owner-only policy changes visible before they take effect.
 
 ## Official token — anti-clone
 
-The only official LIMENIA token is **$LIMENIA** on Robinhood Chain (chain 4663):
-
-`0x0e827a780ccbd618e220b2b0b4471cbc99c93649`
+The only official LIMENIA token is **$LIMENIA** on Robinhood Chain (chain 4663)
 
 - Website: https://limenia.xyz
 - X: https://x.com/limeniahq
 - GitHub: https://github.com/limenialabs
 
-Any other contract address using the LIMENIA name or ticker is not the official token. Always verify the address above character by character before buying or signing. This address is also published on the official website config at https://limenia.xyz/api/config.
+Any other contract address using the LIMENIA name or ticker is not the official token. The contract address is not published in this repository; verify it only through the official channels above before buying or signing.
